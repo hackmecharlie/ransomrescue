@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual env
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project-specific: avoid committing backups, logs and quarantine
+/ransomeware_recovery/backups/
+/ransomeware_recovery/logs/
+/ransomeware_recovery/quarantine/
+
+# Optional: environment files
+.env
+
+# Editor files
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
